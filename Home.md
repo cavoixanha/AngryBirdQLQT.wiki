@@ -1,45 +1,52 @@
-**# Điểm thấp nhất là măt đất: 754**
-**# dieu kien: x < 1600, y < 754**
-vd: <barrier x="955" y="652" type="ice" class="straight-01" rotation="90" ></barrier>
-		y = 652 = 754 - (204/2)
+# Điểm thấp nhất là măt đất: 754
+# Điều kiện: x < 1600, y < 754
+## vd: 
+`<barrier x="955" y="652" type="ice" class="straight-01" rotation="90" ></barrier>  `
+###  		y = 652 = 754 - (204/2)
 		
 **ICE:**
-STRAIGHT_01: w = 204.0, h = 20.0
-STRAIGHT_02: w = 168.0, h = 20.0
-STRAIGHT_03: w = 83.0, h = 20.0
-STRAIGHT_04: w = 41.0, h = 20.0
-SQUARE_01: w = 41.0, h = 41.0
-SQUARE_02: w = 21.0, h = 20.0
-SQUARE_HOLLOW: w = 82.0, h = 82.0
-TRIANGLE_FILLED: w = 80.0, h = 80.0
-TRIANGLE_HOLLOW: w = 82.0, h = 82.0
-CIRCLE_BIG: w = 73.0, h = 74.0
-CIRCLE_SMALL: w = 46.0, h = 46.0
+***
+
+STRAIGHT_01: w = 204.0, h = 20.0  
+STRAIGHT_02: w = 168.0, h = 20.0  
+STRAIGHT_03: w = 83.0, h = 20.0  
+STRAIGHT_04: w = 41.0, h = 20.0  
+SQUARE_01: w = 41.0, h = 41.0  
+SQUARE_02: w = 21.0, h = 20.0  
+SQUARE_HOLLOW: w = 82.0, h = 82.0  
+TRIANGLE_FILLED: w = 80.0, h = 80.0  
+TRIANGLE_HOLLOW: w = 82.0, h = 82.0  
+CIRCLE_BIG: w = 73.0, h = 74.0  
+CIRCLE_SMALL: w = 46.0, h = 46.0  
 
 **STONE:**
-STRAIGHT_01: w = 205.0, h = 20.0
-STRAIGHT_02: w = 168.0, h = 20.0
-STRAIGHT_03: w = 83.0, h = 20.0
-STRAIGHT_04: w = 41.0, h = 20.0
-SQUARE_01: w = 83.0, h = 41.0
-SQUARE_02: w = 42.0, h = 41.0
-SQUARE_03: w = 21.0, h = 20.0
-SQUARE_HOLLOW: w = 82.0, h = 82.0
-TRIANGLE_FILLED: w = 80.0, h = 80.0
-TRIANGLE_HOLLOW: w = 82.0, h = 82.0
-CIRCLE_BIG: w = 75.0, h = 73.0
-CIRCLE_SMALL: w = 38.0, h = 37.0
+***
+
+STRAIGHT_01: w = 205.0, h = 20.0  
+STRAIGHT_02: w = 168.0, h = 20.0  
+STRAIGHT_03: w = 83.0, h = 20.0  
+STRAIGHT_04: w = 41.0, h = 20.0  
+SQUARE_01: w = 83.0, h = 41.0  
+SQUARE_02: w = 42.0, h = 41.0  
+SQUARE_03: w = 21.0, h = 20.0  
+SQUARE_HOLLOW: w = 82.0, h = 82.0  
+TRIANGLE_FILLED: w = 80.0, h = 80.0  
+TRIANGLE_HOLLOW: w = 82.0, h = 82.0  
+CIRCLE_BIG: w = 75.0, h = 73.0  
+CIRCLE_SMALL: w = 38.0, h = 37.0  
 
 **WOOD:**
-STRAIGHT_01: w = 205.0, h = 20.0
-STRAIGHT_02: w = 168.0, h = 21.0
-STRAIGHT_03: w = 83.0, h = 20.0
-STRAIGHT_04: w = 41.0, h = 20.0
-SQUARE_01: w = 83.0, h = 40.0
-SQUARE_02: w = 42.0, h = 41.0
-SQUARE_03: w = 21.0, h = 20.0
-SQUARE_HOLLOW: w = 82.0, h = 82.0
-TRIANGLE_FILLED: w = 80.0, h = 80.0
-TRIANGLE_HOLLOW: w = 82.0, h = 82.0
-CIRCLE_BIG: w = 75.0, h = 76.0
-CIRCLE_SMALL: w = 40.0, h = 41.0
+***
+
+STRAIGHT_01: w = 205.0, h = 20.0  
+STRAIGHT_02: w = 168.0, h = 21.0  
+STRAIGHT_03: w = 83.0, h = 20.0  
+STRAIGHT_04: w = 41.0, h = 20.0  
+SQUARE_01: w = 83.0, h = 40.0  
+SQUARE_02: w = 42.0, h = 41.0  
+SQUARE_03: w = 21.0, h = 20.0  
+SQUARE_HOLLOW: w = 82.0, h = 82.0  
+TRIANGLE_FILLED: w = 80.0, h = 80.0  
+TRIANGLE_HOLLOW: w = 82.0, h = 82.0  
+CIRCLE_BIG: w = 75.0, h = 76.0  
+CIRCLE_SMALL: w = 40.0, h = 41.0  
