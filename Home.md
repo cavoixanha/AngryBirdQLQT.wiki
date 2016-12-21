@@ -56,4 +56,4 @@ CIRCLE_SMALL: w = 40.0, h = 41.0
 ### Bước 1: Vào lấy hình Design
 **Nhấn dữ chuột để lấy tọa độ x, tọa độ y sai**
 ### Bước 3: Tính y và điền vào File xml
-https://drive.google.com/file/d/0B9T5CKjS8MjCSURZM1VNZVRGV28/view?usp=sharing
+![Hình Hướng dẫn lấy tọa độ y](https://uphinhnhanh.com/images/2016/12/21/coordinates49d64.gif)
