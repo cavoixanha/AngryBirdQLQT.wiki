@@ -61,3 +61,5 @@ CIRCLE_SMALL: w = 40.0, h = 41.0
 
 ## Big(Con Heo) tâm ở bên trái và ở giữa theo chiều dọc
 ## Vật cản tâm ở bên trái và ở trên theo chiều dọc
+## Gỗ nằm ngang nên trừ đi 3 đơn vị (không xoay)
+## Gỗ xoay thì lấy điểm đó trừ đi chiều cao
