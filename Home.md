@@ -59,4 +59,5 @@ CIRCLE_SMALL: w = 40.0, h = 41.0
 ![Hình Hướng dẫn lấy tọa độ y](https://uphinhnhanh.com/images/2016/12/21/coordinates49d64.gif)
 
 
-## Big tâm ở bên trái và ở giữa theo chiều dọc
+## Big(Con Heo) tâm ở bên trái và ở giữa theo chiều dọc
+## Vật cản tâm ở bên trái và ở trên theo chiều dọc
