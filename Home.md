@@ -50,3 +50,10 @@ TRIANGLE_FILLED: w = 80.0, h = 80.0
 TRIANGLE_HOLLOW: w = 82.0, h = 82.0  
 CIRCLE_BIG: w = 75.0, h = 76.0  
 CIRCLE_SMALL: w = 40.0, h = 41.0  
+
+## Hướng dẫn sử dụng trên Ubuntu cho nhanh
+### Trước Tiên Cài Đặt imView trên Ubuntu
+### Bước 1: Vào lấy hình Design
+**Nhấn dữ chuột để lấy tọa độ x, tọa độ y sai**
+### Bước 3: Tính y và điền vào File xml
+![Hưỡng dẫn lây tọa độ](https://drive.google.com/open?id=0B9T5CKjS8MjCSURZM1VNZVRGV28)
