@@ -51,6 +51,10 @@ TRIANGLE_HOLLOW: w = 82.0, h = 82.0
 CIRCLE_BIG: w = 75.0, h = 76.0  
 CIRCLE_SMALL: w = 40.0, h = 41.0  
 
+**PIG:**
+***
+
+SMALL: w = 432, h = 48  
 ## Hướng dẫn sử dụng trên Ubuntu cho nhanh
 ### Trước Tiên Cài Đặt imView trên Ubuntu
 ### Bước 1: Vào lấy hình Design
@@ -63,6 +67,9 @@ y = chiều cao của vật trước - 39(chiều cao hiện tại) (Trên mặt
 ## Big(Con Heo) helmet tâm ở bên trái và ở giữa theo chiều dọc
 x = vị trí hiện tại  
 y = chiều cao của vật trước - 42(chiều cao hiện tại) (Trên mặt đắt trừ thêm 6 đơn vị)  
+## Big(Con Heo) small tâm ở bên trái và ở giữa theo chiều dọc
+x = vị trí hiện tại  
+y = chiều cao của vật trước - 48(chiều cao hiện tại) (Trên mặt đắt trừ thêm 3 đơn vị)  
 ## Vật cản tâm ở bên trái và ở trên theo chiều dọc
 ## Gỗ square-01 nằm ngang nên trừ đi 3 đơn vị (không xoay)
 ## Gỗ square-01 xoay
