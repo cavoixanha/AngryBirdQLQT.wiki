@@ -57,7 +57,7 @@ CIRCLE_SMALL: w = 40.0, h = 41.0
 **Nhấn dữ chuột để lấy tọa độ x, tọa độ y sai**
 ### Bước 3: Tính y và điền vào File xml
 ![Hình Hướng dẫn lấy tọa độ y](https://uphinhnhanh.com/images/2016/12/21/coordinates49d64.gif)
-## Big(Con Heo) tâm ở bên trái và ở giữa theo chiều dọc
+## Big(Con Heo) tâm ở bên trái và ở giữa theo chiều dọc (x = vị trí hiện tại, y = chiều cao của vật trước trừ chiều cao hiện tại(=39))
 ## Vật cản tâm ở bên trái và ở trên theo chiều dọc
 ## Gỗ square-01 nằm ngang nên trừ đi 3 đơn vị (không xoay)
 ## Gỗ square-01 xoay thì x = lấy điểm đó trừ đi (chiều cao/2), y = chiều cao của vật trước trừ chiều cao hiện tại
