@@ -38,18 +38,30 @@ CIRCLE_SMALL: w = 38.0, h = 37.0
 **WOOD:**
 ***
 
-**STRAIGHT_01**: w = 205.0, h = 20.0      w/2 = 102.5  
-**STRAIGHT_02**: w = 168.0, h = 21.0      w/2 = 84  
-**STRAIGHT_03**: w = 83.0, h = 20.0       w/2 = 41.5  
-**STRAIGHT_04**: w = 41.0, h = 20.0       w/2 = 20.5  
-**SQUARE_01**: w = 83.0, h = 40.0         w/2 = 41.5  
-**SQUARE_02**: w = 42.0, h = 41.0         w/2 = 41  
-**SQUARE_03**: w = 21.0, h = 20.0         w/2 = 10.5  
-**SQUARE_HOLLOW**: w = 82.0, h = 82.0     w/2 = 41  
-**TRIANGLE_FILLED**: w = 80.0, h = 80.0   w/2 = 40  
-**TRIANGLE_HOLLOW**: w = 82.0, h = 82.0   w/2 = 41  
-**CIRCLE_BIG**: w = 75.0, h = 76.0        w/2 = 37.5  
-**CIRCLE_SMALL**: w = 40.0, h = 41.0      w/2 = 20  
+**STRAIGHT_01**: w = 205.0, h = 20.0  
+w/2 = 102.5  
+**STRAIGHT_02**: w = 168.0, h = 21.0      
+w/2 = 84  
+**STRAIGHT_03**: w = 83.0, h = 20.0       
+w/2 = 41.5  
+**STRAIGHT_04**: w = 41.0, h = 20.0       
+w/2 = 20.5  
+**SQUARE_01**: w = 83.0, h = 40.0         
+w/2 = 41.5  
+**SQUARE_02**: w = 42.0, h = 41.0         
+w/2 = 41  
+**SQUARE_03**: w = 21.0, h = 20.0         
+w/2 = 10.5  
+**SQUARE_HOLLOW**: w = 82.0, h = 82.0     
+w/2 = 41  
+**TRIANGLE_FILLED**: w = 80.0, h = 80.0   
+w/2 = 40  
+**TRIANGLE_HOLLOW**: w = 82.0, h = 82.0   
+w/2 = 41  
+**CIRCLE_BIG**: w = 75.0, h = 76.0        
+w/2 = 37.5  
+**CIRCLE_SMALL**: w = 40.0, h = 41.0      
+w/2 = 20  
 
 **PIG:**
 ***
