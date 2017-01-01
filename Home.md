@@ -74,4 +74,4 @@ y = chiều cao của vật trước - 48(chiều cao hiện tại) (Trên mặt
 ## Gỗ square-01 nằm ngang nên trừ đi 3 đơn vị (không xoay)
 ## Gỗ square-01 xoay
 x = lấy điểm đó trừ đi (chiều cao/2)  
-y = chiều cao của vật trước trừ chiều cao hiện tại  
+y = chiều cao của vật trước - ( chiều cao hiện tại / 2 )
